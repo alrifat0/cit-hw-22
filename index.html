@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>class 22</title>
+  <link rel="stylesheet" href="css/style.css">
+ 
+
+</head>
+
+<body>
+
+  <!-- Page one Name -->
+
+  <div class="game-box" id="startScreen">
+    <h1 class="titel">Wanna Play game?</h1>
+    <input id="nameInput" class="Text" type="text" placeholder="What is your name">
+    <button id="startBtn" class="Btn">Start Game</button>
+    <p id="errorMsg" class="error" hidden>Name Is Missing</p>
+  </div>
+
+  <!-- Page one Number -->
+
+  <div class="game-box" id="playerOne" hidden>
+    <h1 class="titel" id="playerOneTittle"></h1>
+    <input id="playerOneInput" class="Text" type="number" placeholder="Give a number">
+    <button id="playerOneBtn" class="Btn">Let’s Play</button>
+    <p id="playerOneError" class="error" hidden>Please give a number</p>
+  </div>
+
+  <!-- Page two Name -->
+
+  <div class="game-box" id="playerTwoName" hidden>
+    <h1 class="titel">Player - 2 Name</h1>
+    <input id="playerTwoNameInput" class="Text" type="text" placeholder="What is your name">
+    <button id="playerTwoNameBtn" class="Btn">Start Game</button>
+    <p id="playerTwoNameError" class="error" hidden>Name Is Missing</p>
+  </div>
+
+  <!-- Page two Number -->
+
+  <div class="game-box" id="playerTwo" hidden>
+    <h1 class="titel" id="playerTwoTittle">Player - 2</h1>
+    <input id="playerTwoInput" class="Text" type="number" placeholder="Guess a number">
+    <button id="playerTwoBtn" class="Btn">Guess</button>
+    <p id="playerTwoError" class="error" hidden>Please give a number</p>
+  </div>
+
+  <!-- Final Result -->
+   
+  <div class="game-box" id="gameOver" hidden>
+    <h1 class="titel" id="gameOverTittle"></h1>
+  </div>
+  
+  <!-- end -->
+
+  
+  <script src="js/script.js"></script>
+  
+</body>
+
+</html>
